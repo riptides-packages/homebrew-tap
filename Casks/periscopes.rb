@@ -1,9 +1,9 @@
 cask "periscopes" do
-  version "0.0.11"
-  sha256 "3b6639ac0532f2e5efcea5a5d54e5fa645c78ecf7a8703bcf04421a92f498543"
+  version "0.0.12"
+  sha256 "a697656a61696777036f8653212d5e4179039d782d49c27dece3c351f071505f"
 
-  url "https://github.com/riptides-packages/periscopes/releases/download/v#{version}/Periscopes.dmg"
-  name "Periscopes"
+  url "https://github.com/riptides-packages/periscopes/releases/download/v#{version}/periscopes-desktop.dmg"
+  name "Periscopes Desktop"
   desc "Inspects and analyzes AI traffic via the Riptides proxy"
   homepage "https://github.com/riptides-packages/periscopes"
 
@@ -13,5 +13,5 @@ cask "periscopes" do
 
   app "Periscopes.app"
 
-  uninstall quit: "io.riptides.workstation"
+  uninstall quit: "io.riptides.periscopes"
 end
