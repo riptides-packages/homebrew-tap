@@ -2,30 +2,18 @@
 
 Homebrew tap for [Riptides](https://riptides.io) CLI tools and the Periscopes macOS app.
 
-## Installation
+## Riptides CLI
 
 ```sh
-brew tap riptides-packages/homebrew-tap
-brew install --cask riptides-cli
+brew install --cask riptides-packages/tap/riptides-cli
 ```
 
-## Upgrade
-
-```sh
-brew upgrade --cask riptides-cli
-```
-
-## Uninstall
-
-```sh
-brew uninstall --cask riptides-cli
-```
+Upgrade with `brew upgrade --cask riptides-cli`, remove with `brew uninstall --cask riptides-cli`.
 
 ## Periscopes CLI
 
 ```sh
-brew tap riptides-packages/homebrew-tap
-brew install --cask periscopes-cli
+brew install --cask riptides-packages/tap/periscopes-cli
 ```
 
 Upgrade with `brew upgrade --cask periscopes-cli`, remove with `brew uninstall --cask periscopes-cli`.
