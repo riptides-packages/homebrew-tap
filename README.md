@@ -21,6 +21,15 @@ brew upgrade --cask riptides-cli
 brew uninstall --cask riptides-cli
 ```
 
+## Periscopes CLI
+
+```sh
+brew tap riptides-packages/homebrew-tap
+brew install --cask periscopes-cli
+```
+
+Upgrade with `brew upgrade --cask periscopes-cli`, remove with `brew uninstall --cask periscopes-cli`.
+
 ## Periscopes
 
 ```sh
