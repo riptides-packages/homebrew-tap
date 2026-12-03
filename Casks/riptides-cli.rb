@@ -1,14 +1,14 @@
 cask "riptides-cli" do
-  version "0.7.16"
+  version "0.7.17"
 
   on_arm do
-    url "https://github.com/riptides-packages/daemon/releases/download/v0.7.16/riptides-cli_0.7.16_darwin_arm64.tar.gz"
-    sha256 "5f4034776ab4e7d41e2a52aa32b5e055b4accdd493d0dc1a653ebaa45d80f7c7"
+    url "https://github.com/riptides-packages/daemon/releases/download/v0.7.17/riptides-cli_0.7.17_darwin_arm64.tar.gz"
+    sha256 "f6ccadec5c6c1c11a53618664f74b78034b2f27b02f881ce4d5ef759e8b2daf6"
   end
 
   on_intel do
-    url "https://github.com/riptides-packages/daemon/releases/download/v0.7.16/riptides-cli_0.7.16_darwin_amd64.tar.gz"
-    sha256 "7d87a7af697432e7bd46072951b12b0ae1795144885247abb8108ef88415a794"
+    url "https://github.com/riptides-packages/daemon/releases/download/v0.7.17/riptides-cli_0.7.17_darwin_amd64.tar.gz"
+    sha256 "da1069de14e7b01abd90c27b76a372ab7711776122754592aefbe765c87a9e99"
   end
 
   binary "riptides-cli"
