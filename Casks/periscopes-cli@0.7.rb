@@ -1,14 +1,14 @@
 cask "periscopes-cli@0.7" do
-  version "0.7.16"
+  version "0.7.17"
 
   on_arm do
-    url "https://github.com/riptides-packages/daemon/releases/download/v0.7.16/periscopes-cli_0.7.16_darwin_arm64.tar.gz"
-    sha256 "c121c34f63544729c2f85011fc51ad2027f47dac14447b56d330725949e09605"
+    url "https://github.com/riptides-packages/daemon/releases/download/v0.7.17/periscopes-cli_0.7.17_darwin_arm64.tar.gz"
+    sha256 "1adc0e98485559d9f36b68593a0b3d498f687ad57e3243ae17ba55940f8fbe3f"
   end
 
   on_intel do
-    url "https://github.com/riptides-packages/daemon/releases/download/v0.7.16/periscopes-cli_0.7.16_darwin_amd64.tar.gz"
-    sha256 "6f3e394e618c922b06b084f3d256d07da6591aaedde8feb41ffc48a12f3717c2"
+    url "https://github.com/riptides-packages/daemon/releases/download/v0.7.17/periscopes-cli_0.7.17_darwin_amd64.tar.gz"
+    sha256 "3388812383c4b18d2183edd2572b519da7c570557d46de72562a5df75a15a375"
   end
 
   name "Periscopes CLI"
@@ -19,8 +19,4 @@ cask "periscopes-cli@0.7" do
   depends_on macos: :tahoe
 
   binary "periscopes"
-
-  postflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/periscopes"]
-  end
 end
