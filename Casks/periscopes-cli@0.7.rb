@@ -1,14 +1,14 @@
 cask "periscopes-cli@0.7" do
-  version "0.7.19"
+  version "0.7.20"
 
   on_arm do
-    url "https://github.com/riptides-packages/daemon/releases/download/v0.7.19/periscopes-cli_0.7.19_darwin_arm64.tar.gz"
-    sha256 "9778e1e463c1c53989de01fcad4d8605a65ba5dcf9f01a50aaba5384e4091951"
+    url "https://github.com/riptides-packages/daemon/releases/download/v0.7.20/periscopes-cli_0.7.20_darwin_arm64.tar.gz"
+    sha256 "cf125b658c7b520917cb29c78a5891430bee1766598b48b857a4c129637c049d"
   end
 
   on_intel do
-    url "https://github.com/riptides-packages/daemon/releases/download/v0.7.19/periscopes-cli_0.7.19_darwin_amd64.tar.gz"
-    sha256 "723e953bdc411f422390a59598a7bf0c300c601dd2c0ca43f72bd1e26242b16e"
+    url "https://github.com/riptides-packages/daemon/releases/download/v0.7.20/periscopes-cli_0.7.20_darwin_amd64.tar.gz"
+    sha256 "a7bb8caeec89dc2802ad0669a5a175a76d27e2986dc39493da4d31ada32e2580"
   end
 
   name "Periscopes CLI"
