@@ -1,6 +1,6 @@
 cask "periscopes" do
-  version "0.0.17"
-  sha256 "42abf5a9affedfa1ccd7f2d89b5008e675c0e9deafae0c69df7039c527278ad9"
+  version "0.1.0"
+  sha256 "362ef8a5971353b8bbb4cb83654b2b5136f22c9888c3694c6f61fcd0cc46f015"
 
   url "https://github.com/riptides-packages/periscopes/releases/download/v#{version}/periscopes-desktop.dmg"
   name "Periscopes Desktop"
